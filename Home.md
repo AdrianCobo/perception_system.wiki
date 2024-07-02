@@ -14,3 +14,6 @@ Hoy hemos empezado con el proyecto testeando el sensor lidar y la camara que iba
 
 ![Screenshot from 2024-07-02 11-31-32](https://github.com/AdrianCobo/perception_system/assets/98641977/3f65753d-c79c-4dbd-a624-3d9f304d4933)
 
+## 02-07-2024
+
+Hoy he estado trabajando con la nvidia Jetson nano (actualizandola y configurandola para que funcione correctamente con ros2-humble) y ver si podemos emplearlo como procesador del sistema que estamos desarrollando.

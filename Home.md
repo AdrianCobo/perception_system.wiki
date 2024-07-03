@@ -16,4 +16,4 @@ Hoy hemos empezado con el proyecto testeando el sensor lidar y la camara que iba
 
 ## 02-07-2024
 
-Hoy he estado trabajando con la nvidia Jetson nano (actualizandola y configurandola para que funcione correctamente con ros2-humble) y ver si podemos emplearlo como procesador del sistema que estamos desarrollando.
+Hoy he estado trabajando con la nvidia Jetson nano (actualizandola y configurandola para que funcione correctamente con ros2-humble) y ver si podemos emplearlo como procesador del sistema que estamos desarrollando. Intente actualizar de ubuntu 20 a 22 directamente y no funcionó. Mañana volvere a intentar siguiendo otros pasos. Tampoco parece funcionar intentar instalar ubuntu-desktop desde un usb booteable directamente ya que no lo reconoce. Hay que usar el SDK de Nvidia.

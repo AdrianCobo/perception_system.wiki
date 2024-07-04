@@ -24,3 +24,5 @@ Hoy he probado con otra Jetson para actualizar de ubuntu 20 a 22 siguiendo los p
 
 También he tenido un problema a la hora de tratar de actualizar la Jetson y es que no me cargaba el internet por cable ethernet. Lo he solucionando eliminando el perfil que habia en settings(ubuntu)/network/wired(click en la tuerca de configuracion)/eliminarperfildeconexion.
 Creo que estaba configurado mal o que estaba configurado para interacutar con un robot.
+
+Tambien tengo el problema de que no me deja ejecutar ni firefox ni epiphany ni chromium por lo que he tenido que seguir probando hasta darme por bencido para usar un webrowser. He estado investigando y suele pasar esto cuando actualizas de ubuntu 20 a 22.

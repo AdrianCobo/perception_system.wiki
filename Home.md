@@ -26,3 +26,7 @@ También he tenido un problema a la hora de tratar de actualizar la Jetson y es 
 Creo que estaba configurado mal o que estaba configurado para interacutar con un robot.
 
 Tambien tengo el problema de que no me deja ejecutar ni firefox ni epiphany ni chromium por lo que he tenido que seguir probando hasta darme por bencido para usar un webrowser. He estado investigando y suele pasar esto cuando actualizas de ubuntu 20 a 22.
+
+## 04-07-2024
+
+Hoy he probado a instalar Ros Humble y ha funcionado. Tambien he instaldo otro webroser llamado Falkon. Mañana tendria que ver si funciona el laser y la camara conectados a la Jetson.

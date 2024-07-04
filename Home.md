@@ -29,4 +29,4 @@ Tambien tengo el problema de que no me deja ejecutar ni firefox ni epiphany ni c
 
 ## 04-07-2024
 
-Hoy he probado a instalar Ros Humble y ha funcionado. Tambien he instaldo otro webroser llamado Falkon. Mañana tendria que ver si funciona el laser y la camara conectados a la Jetson.
+Hoy he probado a instalar Ros Humble y ha funcionado. Tambien he instaldo otro webroser llamado Falkon. Mañana tendria que ver si funciona el laser y la camara conectados a la Jetson. Tambien he instalado los paquetes de la realsense en la Jetson.

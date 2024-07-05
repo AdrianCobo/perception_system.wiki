@@ -29,4 +29,10 @@ Tambien tengo el problema de que no me deja ejecutar ni firefox ni epiphany ni c
 
 ## 04-07-2024
 
-Hoy he probado a instalar Ros Humble y ha funcionado. Tambien he instaldo otro webroser llamado Falkon. Mañana tendria que ver si funciona el laser y la camara conectados a la Jetson. Tambien he instalado los paquetes de la realsense en la Jetson.
+Hoy he probado a instalar Ros Humble y ha funcionado. Tambien he instaldo otro webroser llamado Falkon. Mañana tendria que ver si funciona el laser y la camara conectados a la Jetson. Tambien he instalado los paquetes de la realsense en la Jetson. Aunque los del lidar me han dado errores a la hora de compliar. Mañana intentaré solucionarlos
+
+## 05-07-2024
+
+Hoy he conseguido solucionar los errores a la hora de compilar los paquetes del lidar. Los problemas venian por que me estaba encontrando el paquete roscpp (condicion que habia en el CMakeList.txt del paquete rslidar_sdk) y me estaba compilando el paquete para ros1 y ros2. Para solucionar esto como no entendia por que me encontraba roscpp cuando solo tengo instalado ros1 (creo que es problema del SDK de la jetson) simplemente he modificado el CMakeList.txt para que ya no me lo compile para ros1. En la imagen siguente imagen se pueden ver todas las lineas que he borrado del fichero.
+
+![Screenshot from 2024-07-05 13-22-17](https://github.com/AdrianCobo/perception_system/assets/98641977/84949267-9308-4487-8f5d-879aa85ff718)

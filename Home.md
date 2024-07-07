@@ -35,3 +35,11 @@ Hoy he probado a instalar ROS Humble y ha funcionado. También he instalado otro
 Hoy he conseguido solucionar los errores al compilar los paquetes del LIDAR. Los problemas venían porque me encontraba el paquete roscpp (condición que había en el CMakeLists.txt del paquete rslidar_sdk) y me estaba compilando el paquete para ROS1 y ROS2. Para solucionar esto, como no entendía por qué me encontraba roscpp cuando solo tengo instalado ROS2 (creo que es un problema del SDK de la Jetson), simplemente he modificado el CMakeLists.txt para que ya no me lo compile para ROS1. En la siguiente imagen se pueden ver todas las líneas que he borrado del fichero.
 
 ![Screenshot from 2024-07-05 13-22-17](https://github.com/AdrianCobo/perception_system/assets/98641977/84949267-9308-4487-8f5d-879aa85ff718)
+
+## 07-07-2024
+
+Hoy he probado a lanzar los nodos del lidar en la Jetson con el lidar conectado y ha funcionado.También he probado a lanzar los nodos sin tener el lidar conectado y ha crasheado por lo que hay que tener cuidado.
+
+Este ha sido el resultado:
+
+![WhatsApp Image 2024-07-07 at 09 31 58](https://github.com/AdrianCobo/perception_system/assets/98641977/87782b89-2f7b-4e63-b9f4-c84ffac85d42)

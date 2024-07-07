@@ -43,3 +43,5 @@ Hoy he probado a lanzar los nodos del lidar en la Jetson con el lidar conectado 
 Este ha sido el resultado:
 
 ![WhatsApp Image 2024-07-07 at 09 31 58](https://github.com/AdrianCobo/perception_system/assets/98641977/87782b89-2f7b-4e63-b9f4-c84ffac85d42)
+
+También he hecho un [nodo](https://github.com/AdrianCobo/perception_system/blob/main/src/fps_calculator_node.cpp) para calcular los FPS de la cámara. Esto nos va a ser util para saber si la Jetson puede funcionar correctamente cuando se están usando el lidar y la cámara a la vez.

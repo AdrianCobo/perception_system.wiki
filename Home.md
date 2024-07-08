@@ -48,8 +48,8 @@ También he hecho un [nodo](https://github.com/AdrianCobo/perception_system/blob
 
 ## 08-07-2024
 
-Hoy he probado a lanzar a la vez la camara con pointcloud e imagen a color como salida y el lidar a la vez y he realizado un test de rendimiento para ver los fps de la camara de color mientras tenia todos los nodos ejecutandose en la Jetson. El resultado ha sido de una obtencion de entre 10 y 15 FPS. También tengo que tener en cuenta que el usb que usaba era 2.1 por lo que puede/seguramente que esto afecte al rendimiento de la cámara. El proximo día haré el mismo test con otro cable. 
+Hoy he probado a lanzar al mismo tiempo la cámara con pointcloud e imagen a color como salida y el LIDAR, y he realizado un test de rendimiento para ver los FPS de la cámara de color mientras tenía todos los nodos ejecutándose en la Jetson. El resultado ha sido una obtención de entre 10 y 15 FPS. También tengo que tener en cuenta que el USB que usaba era 2.1, por lo que puede (seguramente) que esto afecte al rendimiento de la cámara. El próximo día haré el mismo test con otro cable.
 
-En esta grafica se representa en el eje vertical los fps obtenidos y en el horizontal el numero de iteracion en el que esperaba hasta obtener 30 imagenes de la camara y calcular el tiempo que he tardado en obtenerlos.
+En esta gráfica se representa en el eje vertical los FPS obtenidos y en el horizontal el número de iteración en el que esperaba hasta obtener 30 imágenes de la cámara y calcular el tiempo que he tardado en obtenerlas.
 
 ![Screenshot from 2024-07-08 12-48-19](https://github.com/AdrianCobo/perception_system/assets/98641977/a1d47785-8a46-4020-8539-7d79ea6682ab)

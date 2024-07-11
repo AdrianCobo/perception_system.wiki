@@ -53,3 +53,24 @@ Hoy he probado a lanzar al mismo tiempo la cámara con pointcloud e imagen a col
 En esta gráfica se representa en el eje vertical los FPS obtenidos y en el horizontal el número de iteración en el que esperaba hasta obtener 30 imágenes de la cámara y calcular el tiempo que he tardado en obtenerlas.
 
 ![Screenshot from 2024-07-08 12-48-19](https://github.com/AdrianCobo/perception_system/assets/98641977/a1d47785-8a46-4020-8539-7d79ea6682ab)
+
+## 09-07-2024
+
+Hoy he seguido probando con la cámara y me he dado cuenta de que no funciona correctamente, ya que las imágenes dejan de publicarse. Tendré que esperar para probar con una nueva. Mientras tanto, he decidido avanzar con el diseño del soporte que va a usar el sistema.
+
+## 10-07-2024
+
+Hoy he avanzado un poco con el diseño del soporte:
+
+![update_wiki](https://github.com/AdrianCobo/perception_system/assets/98641977/6f7d108d-624e-4807-af40-594167718e09)
+
+## 10-07-2024
+
+Hoy he continuado con el diseño del soporte:
+
+![Screenshot from 2024-07-11 11-37-44](https://github.com/AdrianCobo/perception_system/assets/98641977/b20535ac-58a6-43b8-9c6c-5d53a798b105)
+
+![Screenshot from 2024-07-11 11-38-12](https://github.com/AdrianCobo/perception_system/assets/98641977/a6c75116-12d7-4a78-a31f-fbe75447565c)
+
+Faltaría tener en cuenta la batería, comprobar dónde van los tornillos del lidar y si los cables se conectarían correctamente.
+

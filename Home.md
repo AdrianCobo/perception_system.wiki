@@ -74,3 +74,8 @@ Hoy he continuado con el diseño del soporte:
 
 Faltaría tener en cuenta la batería, comprobar dónde van los tornillos del lidar y si los cables se conectarían correctamente.
 
+## 12-07-2024
+
+Hoy he continuado con el diseño del soporte para los sensores:
+
+![Screenshot from 2024-07-14 10-10-47](https://github.com/user-attachments/assets/dcacd76d-a880-4924-982b-cc4ec6121ccd)

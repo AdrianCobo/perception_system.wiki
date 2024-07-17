@@ -79,3 +79,9 @@ Faltaría tener en cuenta la batería, comprobar dónde van los tornillos del li
 Hoy he continuado con el diseño del soporte para los sensores:
 
 ![Screenshot from 2024-07-14 10-10-47](https://github.com/user-attachments/assets/dcacd76d-a880-4924-982b-cc4ec6121ccd)
+
+## 17-07-2024
+
+Hoy he continuado mejorando el soporte:
+
+![Screenshot from 2024-07-17 11-29-28](https://github.com/user-attachments/assets/9b1927a7-0d7e-4df7-85d7-f0decc353c92)

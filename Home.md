@@ -85,3 +85,21 @@ Hoy he continuado con el diseño del soporte para los sensores:
 Hoy he continuado mejorando el soporte:
 
 ![Screenshot from 2024-07-17 11-29-28](https://github.com/user-attachments/assets/9b1927a7-0d7e-4df7-85d7-f0decc353c92)
+
+## 27-08-2024
+
+Hoy he medido los fps de los nodos de la camara para ver si el rendimiento baja cuando se ejecutan a la vez que el sensor lidar. Los resultados han sido:
+- Fps camara ejecutando sola imagenes a color: 25hz
+- Fps de camara funcionando con el lidar imagenes a color: 5hz
+- Fps de camara funcionando con el lidar imagenes de profundidad: 15
+- Fps de lidar funcionando con la camara: 10
+
+* También nos hemos dado cuenta de que la Jetson no parece ser capaz de poder procesar el pointcloud, imu, imagenes a color e imagen de disparidad junto con la nube de puntos del lidar a la vez y se muere el el pintcloud generado por la camara. Esto no es importante para este proyecto ya que la camara genera dicha nube de puntos a partir de la imagen de color y de disparidad y podemos hacer nosostros nuestros propios nodos de ros que hicesen esta tarea.
+
+##  
+
+Hoy he impreso en 3D el modelo del soporte que diseñé los dias anteriores usando freecad. Parece todo acoplarse adecuadamente excepto por la ubicación de los tornillos del lidar que no parecen ser las medidas correctas y porque es algo complicado atornillar estos tornillos a la base por el diseño. para una verión siguiente tengo que corregir estos fallos pero de momento me vale. 
+
+Resultado de la primera versión del soporte:
+ 
+![Soporte v1.0,0](https://drive.google.com/file/d/1k9k2Yi9WQtfhCKjXQdowSUjlYmEyZoFZ/view?usp=sharing)

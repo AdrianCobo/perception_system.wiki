@@ -102,5 +102,4 @@ Hoy he impreso en 3D el modelo del soporte que diseñé los dias anteriores usan
 
 Resultado de la primera versión del soporte:
  
-![Soporte v1.0,0](https://drive.google.com/file/d/1k9k2Yi9WQtfhCKjXQdowSUjlYmEyZoFZ/view?usp=sharing)
-![Soporte v1.0.0](https://drive.google.com/file/d/1k9k2Yi9WQtfhCKjXQdowSUjlYmEyZoFZ/view?usp=sharing)
+![SOPORTEV1 0 0](https://github.com/user-attachments/assets/bf25ac64-7388-4a85-9424-4546549fc4ff)

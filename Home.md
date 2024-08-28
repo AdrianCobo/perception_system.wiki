@@ -104,3 +104,7 @@ Hoy he impreso en 3D el modelo del soporte que diseñé los días anteriores usa
 Resultado de la primera versión del soporte:
  
 ![SOPORTEV1 0 0](https://github.com/user-attachments/assets/bf25ac64-7388-4a85-9424-4546549fc4ff)
+
+También he hecho el URDF del sistema de percepción:
+
+![Screenshot from 2024-08-28 14-33-07](https://github.com/user-attachments/assets/e4698956-be0a-4728-aa15-e4c580c81812)

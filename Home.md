@@ -90,9 +90,9 @@ Hoy he continuado mejorando el soporte:
 
 Hoy he medido los FPS de los nodos de la cámara para ver si el rendimiento baja cuando se ejecutan al mismo tiempo que el sensor LiDAR. Los resultados han sido:
 
-- FPS de la cámara ejecutando imágenes a color sola: 25 Hz.
-- FPS de la cámara funcionando con el LiDAR e imágenes a color: 5 Hz.
-- FPS de la cámara funcionando con el LiDAR e imágenes de profundidad: 15 Hz.
+- FPS de las imágenes a color funcionando la camara sola: 25 Hz.
+- FPS de las imágenes a color funcionando con el LiDAR: 5 Hz.
+- FPS  de las imágenes de profundidad funcionando con el LiDAR: 15 Hz.
 - FPS del LiDAR funcionando con la cámara: 10 Hz.
 
 *También nos hemos dado cuenta de que la Jetson no parece ser capaz de procesar el point cloud, IMU, imágenes a color e imagen de disparidad junto con la nube de puntos del LiDAR a la vez, lo que provoca que se detenga el point cloud generado por la cámara. Esto no es importante para este proyecto ya que la cámara genera dicha nube de puntos a partir de la imagen de color y de disparidad, y podemos crear nuestros propios nodos de ROS que realicen esta tarea.
@@ -108,3 +108,20 @@ Resultado de la primera versión del soporte:
 También he hecho el URDF del sistema de percepción:
 
 ![Screenshot from 2024-08-28 14-33-07](https://github.com/user-attachments/assets/e4698956-be0a-4728-aa15-e4c580c81812)
+
+## 30-08-24
+
+Hoy he terminado de pulir el URDF y he testeado el rendimiento de los sensores conectados a mi ordenador, en lugar de a la Jetson, para evaluar si es mejor o peor.
+
+Resultados obtenidos:
+
+- FPS de las imágenes a color funcionando con el LiDAR: 30 Hz.
+- FPS de las imágenes de profundidad con el LiDAR: 30 Hz.
+- FPS del pointcloud publicado por la cámara funcionando con el LiDAR: 30 Hz.
+- FPS del LiDAR funcionando con la cámara: 10 Hz.
+
+Vemos cómo el rendimiento de la cámara es mucho mejor cuando está conectada a mi ordenador que a la Jetson, pudiendo incluso publicar pointclouds, cosa que no podía hacer cuando la cámara estaba conectada directamente a la Jetson.
+
+Resultado del sistema de percepción tras haber terminado el URDF:
+
+![Screenshot from 2024-08-30 13-48-15](https://github.com/user-attachments/assets/bd6b0d10-0912-4286-8289-8b6267be7bf2)

@@ -136,3 +136,10 @@ As for the former, it is a state estimation problem. You can use standard AHRS a
 También he probado a usar la power bank proporcionada por la universidad para alimentar la jetson y fundiona correctamente ya que la salida de alimentación de esta es de 20v y la salida del cargador de la jetson es de 19V y puede usar un voltaje de entre 9 y 20 voltios para que funcione. El resultado de la prueba ha sido exitoso funcionando incluso los nodos de la camara (los de las imagenes de color y profundidad) de forma correcta. Para conectar la bateria a la jetosn necesito un adaptador de dc a 5.5x2.5mm
 
 También tengo que ser capaz de alimentar con la batería el lidar, para ello necesito un convertidor de usb a dc 5.5x2.1
+
+Finalmente, he probado a lanzar todo en la Jetson con el launcher y el URDF actualizados, y todo parece funcionar correctamente, aunque persisten los problemas de la cámara:
+
+- No se genera la pointcloud de la cámara.
+- La imagen de color tiene un FPS muy bajo o se congela.
+
+Aunque no todo va mal, ya que la IMU, la imagen de profundidad y el LIDAR parecen funcionar correctamente con la Jetson, y eso es todo lo que necesitamos por el momento.

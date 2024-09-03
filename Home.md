@@ -125,3 +125,7 @@ Vemos cómo el rendimiento de la cámara es mucho mejor cuando está conectada a
 Resultado del sistema de percepción tras haber terminado el URDF:
 
 ![Screenshot from 2024-08-30 13-48-15](https://github.com/user-attachments/assets/bd6b0d10-0912-4286-8289-8b6267be7bf2)
+
+## 03-09-24
+
+Hoy me he intentado publicar una trasformada desde el frame odom obtenido por el paquete 'imu_filter_madgwick' a la base del robot, el problema es que la transformada que publica es solo para visualizacion y no usa la informacion de los sensores de la camara para obtener la traslación, solo la rotacion y esto tiene sentido ya que la imu solo debe usarse para corregir la orientacion del robot, la traslacion enseguida divergeria debido al ruido es por ello que si quiero obtener el moviento traslacional del robot necesito informacion de otros sensores como la nube de puntos del lidar o la camara(slam) o las imagenes de la camara (vslam).

@@ -165,7 +165,7 @@ sudo docker tag sdkmanager:2.1.0.11698-Ubuntu_20.04 sdkmanager:latest
 5) Instala jetpack en la Jetson (modifica solo los argumentos --version (Jetpack version) o --targer (jetson model))
 $ sudo docker run -it --privileged -v /dev/bus/usb:/dev/bus/usb/ -v /dev:/dev -v /media/$USER:/media/nvidia:slave --name JetPack_NX_Devkit72 --network host sdkmanager --cli --action install --login-type devzone --product Jetson --target-os Linux --version 5.1.4 --host --target JETSON_AGX_XAVIER_TARGETS --flash --license accept --stay-logged-in true  --collect-usage-data enable --exit-on-finish
 6) Pon la Jetson en modo recovery para flasear e instalar todo haz esto antes de que termine de descargarse todo en el paso anterior:
-Presiona el boton central 5 segundos y pasado ese tiempo y sin haber soltado presiona el boton de encender. 
+Conecta el usb a tu ordenador  y el usb-c de la jetson pero no el que esta debajo de la entrada de alimentación dc, sino el tipo c que esta pegado a los botones; después presiona el boton central 5 segundos y pasado ese tiempo y sin haber soltado presiona el boton de encender. 
 Truco: puedes usar el sdk normal de nvidia para verificar que tu ordenador está detectando la jetson correctamente (el sdk normal no vale si estas usando una version de ubuntu distinta de la que quieres usar en la Jetson)
 7) limpia toda la guarrería que te han dejado los dockers:
 $ sudo docker container ls -a

@@ -152,6 +152,7 @@ Instalar jetpack en Jetson AGX Xavier:
 1) Ve a la [página para instalar](https://developer.nvidia.com/sdk-manager) el sdk
 2) Descarga el docker para el ubuntu mas bajo (no el que tu tengas)
 3) ejectuta antes de instalar el docker:
+$ sudo apt install qemu-user-static binfmt-support
 $ sudo update-binfmts --enable
 $ sudo killall adb
 4) instala el docker:

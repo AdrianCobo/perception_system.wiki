@@ -143,3 +143,29 @@ Finalmente, he probado a lanzar todo en la Jetson con el launcher y el URDF actu
 - La imagen de color tiene un FPS muy bajo o se congela.
 
 Aunque no todo va mal, ya que la IMU, la imagen de profundidad y el LIDAR parecen funcionar correctamente con la Jetson, y eso es todo lo que necesitamos por el momento.
+
+09-09-2024
+
+Hoy he probado a usar la bateria portatil para alimentar todo el sistema de percepcion y funciona. Tambien para solucionar el problema de la camara hemos decidido probar ubuntu 20 en lugar de 22 con los drivers de nvidia por si tuvieramos un problema de drivers. Para ello y aunque he tardado he conseguido la forma para instalar correctamente Jetpack en la Jetson. Tienes los pasos a seguir abajo.
+
+Instalar jetpack en Jetson AGX Xavier:
+1) Ve a la [página para instalar](https://developer.nvidia.com/sdk-manager) el sdk
+2) Descarga el docker para el ubuntu mas bajo (no el que tu tengas)
+3) ejectuta antes de instalar el docker:
+$ sudo update-binfmts --enable
+$ sudo killall adb
+4) instala el docker:
+$ docker load -i ./sdkmanager-[version].[build#]-[base_OS]_docker.tar.gz (último argumento = archivo_descargado)
+$ docker tag sdkmanager:[version].[build#] sdkmanager:latest
+Ejemplo real:
+sudo docker load -i ./sdkmanager-2.1.0.11698-Ubuntu_20.04_docker.tar.gz
+sudo docker tag sdkmanager:2.1.0.11698-Ubuntu_20.04 sdkmanager:latest
+
+5) Instala jetpack en la Jetson (modifica solo los argumentos --version (Jetpack version) o --targer (jetson model))
+$ sudo docker run -it --privileged -v /dev/bus/usb:/dev/bus/usb/ -v /dev:/dev -v /media/$USER:/media/nvidia:slave --name JetPack_NX_Devkit72 --network host sdkmanager --cli --action install --login-type devzone --product Jetson --target-os Linux --version 5.1.4 --host --target JETSON_AGX_XAVIER_TARGETS --flash --license accept --stay-logged-in true  --collect-usage-data enable --exit-on-finish
+6) Pon la Jetson en modo recovery para flasear e instalar todo haz esto antes de que termine de descargarse todo en el paso anterior:
+Presiona el boton central 5 segundos y pasado ese tiempo y sin haber soltado presiona el boton de encender. 
+Truco: puedes usar el sdk normal de nvidia para verificar que tu ordenador está detectando la jetson correctamente (el sdk normal no vale si estas usando una version de ubuntu distinta de la que quieres usar en la Jetson)
+7) limpia toda la guarrería que te han dejado los dockers:
+$ sudo docker container ls -a
+$ sudo docker container rm [container] (pej: 0c367eb634d1)

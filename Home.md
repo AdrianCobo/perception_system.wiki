@@ -149,7 +149,7 @@ Aunque no todo va mal, ya que la IMU, la imagen de profundidad y el LIDAR parece
 Hoy he probado a usar la bateria portatil para alimentar todo el sistema de percepcion y funciona. Tambien para solucionar el problema de la camara hemos decidido probar ubuntu 20 en lugar de 22 con los drivers de nvidia por si tuvieramos un problema de drivers. Para ello y aunque he tardado he conseguido la forma para instalar correctamente Jetpack en la Jetson. Tienes los pasos a seguir abajo.
 
 Instalar jetpack en Jetson AGX Xavier:
-1) Ve a la [página para instalar](https://developer.nvidia.com/sdk-manager) el sdk
+1) Ve a la [página para instalar](https://developer.nvidia.com/sdk-manager) el sdk y [revisa esta](https://developer.nvidia.com/sdk-manager) por si acaso
 2) Descarga el docker para el ubuntu mas bajo (no el que tu tengas)
 3) ejectuta antes de instalar el docker:
 $ sudo apt install qemu-user-static binfmt-support

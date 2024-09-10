@@ -144,7 +144,7 @@ Finalmente, he probado a lanzar todo en la Jetson con el launcher y el URDF actu
 
 Aunque no todo va mal, ya que la IMU, la imagen de profundidad y el LIDAR parecen funcionar correctamente con la Jetson, y eso es todo lo que necesitamos por el momento.
 
-09-09-2024
+09-09-2024 (Instalando Jetpack)
 
 Hoy he probado a usar la batería portátil para alimentar todo el sistema de percepción, y funciona. Para solucionar el problema de la cámara, hemos decidido probar Ubuntu 20 en lugar de 22, con los drivers de NVIDIA, por si fuera un problema de controladores. Para ello, y aunque me ha llevado tiempo, he encontrado la forma de instalar correctamente JetPack en la Jetson. Los pasos a seguir están abajo.
 

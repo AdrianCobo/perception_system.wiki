@@ -7,4 +7,6 @@ $ export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
 3) Clona este repo y el del [Lidar](https://github.com/AdrianCobo/rslidar_sdk) y sigue las instrucciones de instalacion
 4) Compila
 5) Instala los paquetes de la camara
+```shell
 $ sudo apt install ros-foxy-realsense2-*
+```

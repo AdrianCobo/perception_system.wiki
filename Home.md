@@ -150,8 +150,8 @@ Hoy he probado a usar la batería portátil para alimentar todo el sistema de pe
 
 Instalar JetPack en Jetson AGX Xavier:
 1) Ve a la [página para instalar](https://developer.nvidia.com/sdk-manager) el SDK y [revisa esta](https://developer.nvidia.com/sdk-manager) por si acaso.
-2) Descarga el docker disponible para el ubuntu mas bajo (no el que tu tengas)
-3) ejectuta antes de instalar el docker:
+2) Descarga el docker disponible para el ubuntu más bajo (no el que tu tengas en tu pc host)
+3) Ejectuta antes de instalar el docker:
 ```shell
 sudo apt install qemu-user-static binfmt-support
 sudo update-binfmts --enable
@@ -167,16 +167,27 @@ Ejemplo real:
 sudo docker load -i ./sdkmanager-2.1.0.11698-Ubuntu_20.04_docker.tar.gz
 sudo docker tag sdkmanager:2.1.0.11698-Ubuntu_20.04 sdkmanager:latest
 ```
-
-5) Instala jetpack en la Jetson (modifica solo los argumentos --version (Jetpack version) o --targer (jetson model))
+5) Instala Jetpack en la Jetson (modifica solo los argumentos --version (Jetpack version) o --targer (jetson model))
 ```shell
 sudo docker run -it --privileged -v /dev/bus/usb:/dev/bus/usb/ -v /dev:/dev -v /media/$USER:/media/nvidia:slave --name JetPack_NX_Devkit72 --network host sdkmanager --cli --action install --login-type devzone --product Jetson --target-os Linux --version 5.1.4 --host --target JETSON_AGX_XAVIER_TARGETS --flash --license accept --stay-logged-in true  --collect-usage-data enable --exit-on-finish
 ```
-6) Pon la Jetson en modo recovery para flasear e instalar todo haz esto antes de que termine de descargarse todo en el paso anterior:
-Conecta el usb a tu ordenador  y el usb-c de la jetson pero no el que esta debajo de la entrada de alimentación dc, sino el tipo c que esta pegado a los botones; después presiona el boton central 5 segundos y pasado ese tiempo y sin haber soltado presiona el boton de encender. 
-Truco: puedes usar el sdk normal de nvidia para verificar que tu ordenador está detectando la jetson correctamente (el sdk normal no vale si estas usando una version de ubuntu distinta de la que quieres usar en la Jetson)
-7) limpia toda la guarrería que te han dejado los dockers:
+6) Pon la Jetson en modo recovery para flashear e instalar todo. Haz esto antes de que termine de descargarse todo en el paso anterior: Conecta el USB a tu ordenador y el USB-C a la Jetson, pero no el que está debajo de la entrada de alimentación DC, sino el tipo C que está junto a los botones. Después, presiona el botón central durante 5 segundos y, sin soltarlo, presiona el botón de encendido.
+
+Truco: puedes usar el SDK Manager de NVIDIA para verificar que tu ordenador detecta correctamente la Jetson (el SDK Manager no sirve si estás usando una versión de Ubuntu distinta de la que deseas usar en la Jetson).
+7) Limpia toda la guarrería que te han dejado los dockers:
 ```shell
 sudo docker container ls -a
 sudo docker container rm [container] (pej: 0c367eb634d1)
 ```
+
+## 10-09-24
+Hoy he probado a ejecutar el sistema de percepción en otra Jetson, pero esta vez con Ubuntu 20.04, ROS-Foxy y los drivers instalados de JetPack de NVIDIA, para ver si los nodos de la imagen a color y el pointcloud dejaban de fallar con los drivers correctamente instalados. Sin embargo, no ha sido el caso.
+
+Al parecer, esto es un problema conocido tanto por Intel RealSense como por NVIDIA. Además, los JetPacks con Ubuntu 20.04 también presentan problemas al iniciar sesión en el sistema, ya que la mayoría de las veces no es posible hacerlo; simplemente aparece un aviso de error.
+
+- Jetson y Realsense [Github Isssue](https://github.com/IntelRealSense/realsense-ros/issues/2396):
+- Jetpack no arranca flag problem ubuntu 20.04 [caso 1](https://forums.developer.nvidia.com/t/warning-test-key-is-used/261245)
+- Jetpack no arranca flag problem ubuntu 20.04 [caso 2](https://forums.developer.nvidia.com/t/test-key-is-used-can-be-removed/225666)
+- Jetpack no arranca flag problem ubuntu 20.04 [caso 3](https://forums.developer.nvidia.com/t/jetson-agx-orin-shows-test-key-warning-when-booting/228466/29)
+
+Mañana continuaré probando a ver si puedo mejorar el funcionamiento de la cámara, y también intentaré construir un mapa 3D con el sistema de percepción usando el paquete de [lidarslam_ros2](https://github.com/rsasaki0109/lidarslam_ros2)

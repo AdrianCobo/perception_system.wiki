@@ -1,6 +1,6 @@
 1) Instala Ros2 [Probado en [Foxy](https://docs.ros.org/en/foxy/Installation/Alternatives/Ubuntu-Development-Setup.html)]
 2) Install cyclone as rmw_dds
-'''
+'''sh
 $ sudo apt install ros-foxy-cyclonedds*
 $ export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
 '''

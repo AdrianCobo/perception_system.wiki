@@ -9,4 +9,6 @@ $ export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
 5) Instala los paquetes de la camara
 ```shell
 $ sudo apt install ros-foxy-realsense2-*
+rosdep update
+rosdep install --from-paths src --ignore-src -y --skip-keys "fastcdr rti-connext-dds-5.3.1 urdfdom_headers"
 ```

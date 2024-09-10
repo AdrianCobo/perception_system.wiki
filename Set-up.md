@@ -1,9 +1,9 @@
 1) Instala Ros2 [Probado en [Foxy](https://docs.ros.org/en/foxy/Installation/Alternatives/Ubuntu-Development-Setup.html)]
 2) Install cyclone as rmw_dds
-'''sh
+```shell
 $ sudo apt install ros-foxy-cyclonedds*
 $ export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
-'''
+```
 3) Clona este repo y el del [Lidar](https://github.com/AdrianCobo/rslidar_sdk) y sigue las instrucciones de instalacion
 4) Compila
 5) Instala los paquetes de la camara

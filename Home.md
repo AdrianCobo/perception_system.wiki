@@ -191,3 +191,16 @@ Al parecer, esto es un problema conocido tanto por Intel RealSense como por NVID
 - Jetpack no arranca flag problem ubuntu 20.04 [caso 3](https://forums.developer.nvidia.com/t/jetson-agx-orin-shows-test-key-warning-when-booting/228466/29)
 
 Mañana continuaré probando a ver si puedo mejorar el funcionamiento de la cámara, y también intentaré construir un mapa 3D con el sistema de percepción usando el paquete de [lidarslam_ros2](https://github.com/rsasaki0109/lidarslam_ros2)
+
+## 11-09-24
+
+Hoy he probado a construir un mapa en 3D usando mi sistema de percepcion y el paquete de [lidarslam_ros2](https://github.com/rsasaki0109/lidarslam_ros2) y ha funcionado:
+
+TODO: añadir imagen del mapa en 3D
+
+También he intentado mejorar el problema de rendimiento que tengo con la cámara pero por el momento no he sido caz. Finalmente continue con el diseño 3D de mi sistema de percepción  para que recogiera en un compartimento la batería portatil que finalmente vamos a emplear para el proyecto y todos los cables necesarios para su correcto funcionamiento:
+
+![Screenshot from 2024-09-12 11-21-00](https://github.com/user-attachments/assets/69178d02-1a99-4c9b-a6a6-1e700b1dac33)
+![Screenshot from 2024-09-12 11-21-51](https://github.com/user-attachments/assets/165bdb5d-aa91-4579-a28d-75637876daa5)
+
+

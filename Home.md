@@ -203,4 +203,14 @@ También he intentado mejorar el problema de rendimiento que tengo con la cámar
 ![Screenshot from 2024-09-12 11-21-00](https://github.com/user-attachments/assets/69178d02-1a99-4c9b-a6a6-1e700b1dac33)
 ![Screenshot from 2024-09-12 11-21-51](https://github.com/user-attachments/assets/165bdb5d-aa91-4579-a28d-75637876daa5)
 
+## 12-09-24
+
+Hoy he continuado con el diseño del nuevo compartimento del sistema de percepcion que va a ser empleado para guardar la batería portatil y los cables del sistema para ello añadí unas ranuras para facilitar la ventilacioin en la Jetson y diseñe unas agarraderas para facilitar al usuario el uso del sistema de percepción cunado quiera mapear distintos entornos:
+
+![Screenshot from 2024-09-12 11-49-09](https://github.com/user-attachments/assets/e5f76794-f656-4ff1-b6dd-4deb2837114d)
+![Screenshot from 2024-09-12 11-49-25](https://github.com/user-attachments/assets/af76b145-3831-4808-9a17-a6cbf2cfd38a)
+![Screenshot from 2024-09-12 11-49-42](https://github.com/user-attachments/assets/0a454e55-ac49-4e03-9ade-057ab3efb0d9)
+
+
+
 

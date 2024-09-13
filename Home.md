@@ -220,7 +220,7 @@ Hoy he terminado de imprimir las agarraderas y el compartimento para la batería
 
 Resultado:
 
-![WhatsApp Image 2024-09-13 at 10 43 19 (1)](https://github.com/user-attachments/assets/1cf75e04-3e88-44a2-bb80-2
+![WhatsApp Image 2024-09-13 at 10 43 19 (1)](https://github.com/user-attachments/assets/1cf75e04-3e88-44a2-bb80-24e9152845d3)
+
 ![WhatsApp Image 2024-09-13 at 10 43 19](https://github.com/user-attachments/assets/896c9f8c-306a-4790-8280-ecac9ec50bcb)
-4e9152845d3)
 

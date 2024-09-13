@@ -196,7 +196,7 @@ Mañana continuaré probando a ver si puedo mejorar el funcionamiento de la cám
 
 Hoy he probado a construir un mapa 3D usando mi sistema de percepción y el paquete de [lidarslam_ros2](https://github.com/rsasaki0109/lidarslam_ros2) y ha funcionado:
 
-TODO: añadir imagen del mapa en 3D
+![Screenshot from 2024-09-11 10-48-35](https://github.com/user-attachments/assets/652f9e3e-ba2c-489a-92c1-6361f4bc2da6)
 
 También he intentado mejorar el problema de rendimiento que tengo con la cámara, pero por el momento no he tenido éxito. Finalmente, continué con el diseño 3D de mi sistema de percepción, de manera que el compartimento recoja la batería portátil que vamos a emplear para el proyecto y todos los cables necesarios para su correcto funcionamiento.
 

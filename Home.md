@@ -194,23 +194,33 @@ Mañana continuaré probando a ver si puedo mejorar el funcionamiento de la cám
 
 ## 11-09-24
 
-Hoy he probado a construir un mapa en 3D usando mi sistema de percepcion y el paquete de [lidarslam_ros2](https://github.com/rsasaki0109/lidarslam_ros2) y ha funcionado:
+Hoy he probado a construir un mapa 3D usando mi sistema de percepción y el paquete de [lidarslam_ros2](https://github.com/rsasaki0109/lidarslam_ros2) y ha funcionado:
 
 TODO: añadir imagen del mapa en 3D
 
-También he intentado mejorar el problema de rendimiento que tengo con la cámara pero por el momento no he sido caz. Finalmente continue con el diseño 3D de mi sistema de percepción  para que recogiera en un compartimento la batería portatil que finalmente vamos a emplear para el proyecto y todos los cables necesarios para su correcto funcionamiento:
+También he intentado mejorar el problema de rendimiento que tengo con la cámara, pero por el momento no he tenido éxito. Finalmente, continué con el diseño 3D de mi sistema de percepción, de manera que el compartimento recoja la batería portátil que vamos a emplear para el proyecto y todos los cables necesarios para su correcto funcionamiento.
 
 ![Screenshot from 2024-09-12 11-21-00](https://github.com/user-attachments/assets/69178d02-1a99-4c9b-a6a6-1e700b1dac33)
 ![Screenshot from 2024-09-12 11-21-51](https://github.com/user-attachments/assets/165bdb5d-aa91-4579-a28d-75637876daa5)
 
 ## 12-09-24
 
-Hoy he continuado con el diseño del nuevo compartimento del sistema de percepcion que va a ser empleado para guardar la batería portatil y los cables del sistema para ello añadí unas ranuras para facilitar la ventilacioin en la Jetson y diseñe unas agarraderas para facilitar al usuario el uso del sistema de percepción cunado quiera mapear distintos entornos:
+Hoy he continuado con el diseño del nuevo compartimento para el sistema de percepción, que será empleado para guardar la batería portátil y los cables del sistema. Para ello, añadí unas ranuras para facilitar la ventilación en la Jetson y diseñé unas agarraderas para que el usuario pueda manejar el sistema de percepción con mayor facilidad cuando desee mapear distintos entornos.
 
 ![Screenshot from 2024-09-12 11-49-09](https://github.com/user-attachments/assets/e5f76794-f656-4ff1-b6dd-4deb2837114d)
 ![Screenshot from 2024-09-12 11-49-25](https://github.com/user-attachments/assets/af76b145-3831-4808-9a17-a6cbf2cfd38a)
 ![Screenshot from 2024-09-12 11-49-42](https://github.com/user-attachments/assets/0a454e55-ac49-4e03-9ade-057ab3efb0d9)
 
+## 13-09-24
 
+Hoy he terminado de imprimir las agarraderas y el compartimento para la batería portátil y los cables. El resultado ha sido óptimo, y el diseño es capaz de almacenar todos los cables y soportar el peso del sistema, sujetándolo solo por las agarraderas, las cuales son bastante cómodas. Solo falta terminar el diseño de la parte superior que asegura la Jetson, la cámara y el LIDAR, y el diseño estaría listo. Esa será la tarea de hoy. Dejo un par de enlaces a videos que podrían ser de interés, así como el resultado del diseño.
 
+- [Impresión 3D de la Caja](https://drive.google.com/file/d/1hx_OeEtcdHTVOvXs2r1qqwKHjAaJEpiT/view?usp=sharing)
+- [Impresión 3D de los soportes](https://drive.google.com/file/d/1BuMdVAgIKpnu0-b6P5RJd47K78O9UiWA/view?usp=sharing)
+
+Resultado:
+
+![WhatsApp Image 2024-09-13 at 10 43 19 (1)](https://github.com/user-attachments/assets/1cf75e04-3e88-44a2-bb80-2
+![WhatsApp Image 2024-09-13 at 10 43 19](https://github.com/user-attachments/assets/896c9f8c-306a-4790-8280-ecac9ec50bcb)
+4e9152845d3)
 

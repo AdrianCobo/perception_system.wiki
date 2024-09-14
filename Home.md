@@ -109,7 +109,7 @@ También he hecho el URDF del sistema de percepción:
 
 ![Screenshot from 2024-08-28 14-33-07](https://github.com/user-attachments/assets/e4698956-be0a-4728-aa15-e4c580c81812)
 
-## 30-08-24
+## 30-08-2024
 
 Hoy he terminado de pulir el URDF y he testeado el rendimiento de los sensores conectados a mi ordenador, en lugar de a la Jetson, para evaluar si es mejor o peor.
 
@@ -126,7 +126,7 @@ Resultado del sistema de percepción tras haber terminado el URDF:
 
 ![Screenshot from 2024-08-30 13-48-15](https://github.com/user-attachments/assets/bd6b0d10-0912-4286-8289-8b6267be7bf2)
 
-## 03-09-24
+## 03-09-2024
 
 Hoy he intentado publicar una transformada desde el frame odom obtenido por el paquete 'imu_filter_madgwick' a la base del robot. El problema es que la transformada que publica es solo para visualización y no usa la información de los sensores de la cámara para obtener la traslación, solo la rotación. Esto tiene sentido, ya que la IMU solo debe usarse para corregir la orientación del robot; la traslación enseguida divergiría debido al ruido. Es por ello que, si quiero obtener el movimiento traslacional del robot, necesito información de otros sensores que me den datos usando feedback, como encoders, la nube de puntos del LIDAR o la cámara (SLAM) o las imágenes de la cámara (VSLAM).
 

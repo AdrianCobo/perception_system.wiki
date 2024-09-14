@@ -228,6 +228,8 @@ Resultado:
 
 Hoy he terminado el diseño de la parte superior del sistema de percepcion corrigiendo la ubicación de los tornillos del lidar que presentaban un ligero error y aumentando la altura de los soportes donde va a ir apoyado el lidar para facilitar al usuario que pueda atornillarlo correctamente siendo este el resultado:
 
+![Screenshot from 2024-09-14 11-31-13](https://github.com/user-attachments/assets/ead71f00-c41f-4928-b6d3-d2e03b647ea4)
+
 ![Screenshot from 2024-09-13 11-08-30](https://github.com/user-attachments/assets/e499bdbd-0c32-4d33-954a-63e11cda2467)
 
 ![Screenshot from 2024-09-13 11-08-48](https://github.com/user-attachments/assets/20811e37-79c1-41aa-8dba-968456a43e22)

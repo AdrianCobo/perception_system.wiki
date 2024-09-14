@@ -224,3 +224,28 @@ Resultado:
 
 ![WhatsApp Image 2024-09-13 at 10 43 19](https://github.com/user-attachments/assets/896c9f8c-306a-4790-8280-ecac9ec50bcb)
 
+## 14-09-24
+
+Hoy he terminado el diseño de la parte superior del sistema de percepcion corrigiendo la ubicación de los tornillos del lidar que presentaban un ligero error y aumentando la altura de los soportes donde va a ir apoyado el lidar para facilitar al usuario que pueda atornillarlo correctamente siendo este el resultado:
+
+![Screenshot from 2024-09-13 11-08-30](https://github.com/user-attachments/assets/e499bdbd-0c32-4d33-954a-63e11cda2467)
+
+![Screenshot from 2024-09-13 11-08-48](https://github.com/user-attachments/assets/20811e37-79c1-41aa-8dba-968456a43e22)
+
+Tambien he terminado el URDF del sistema de percepción:
+
+![Screenshot from 2024-09-13 19-26-35](https://github.com/user-attachments/assets/1d5c26db-e56d-41dd-8bcd-1ecc6fa6747b)
+![Screenshot from 2024-09-13 19-26-51](https://github.com/user-attachments/assets/9fcc0558-d1cd-4034-8ce7-4172d8160620)
+
+
+
+## 15-09-24
+
+Hoy he simplificado los modelos 3D ya que me tardaba mucho en cargar en RVIZ2 debido al gran tamaño de los modelos. Para ello he crado copias de los modelos que tenia pero usando solo formas geometricas simples teniendo como resultado:
+
+DAE de la base donde se apoya el lidar: 70.3 MB -> 174.2 kB
+DAE de la base donde se apoya la Jetson y la camara: 84.2 MB -> 174.3 kB
+DAE del compartimento de los cables y de las agarraderas: 805.3 MB -> 46.3 kB 
+
+Tambien he mejorado un poco el urdf ajustando los links y creo que podría simplificar mas los modelos 3D pero no lo veo ya necesario.
+

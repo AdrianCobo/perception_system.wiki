@@ -226,7 +226,7 @@ Resultado:
 
 ## 14-09-2024
 
-Hoy he terminado el diseño de la parte superior del sistema de percepcion corrigiendo la ubicación de los tornillos del lidar que presentaban un ligero error y aumentando la altura de los soportes donde va a ir apoyado el lidar para facilitar al usuario que pueda atornillarlo correctamente siendo este el resultado:
+Hoy he terminado el diseño de la parte superior del sistema de percepción, corrigiendo la ubicación de los tornillos del LIDAR, que presentaban un ligero error, y aumentando la altura de los soportes donde irá apoyado el LIDAR para facilitar al usuario el atornillado correcto. Este es el resultado:
 
 ![Screenshot from 2024-09-14 11-31-13](https://github.com/user-attachments/assets/ead71f00-c41f-4928-b6d3-d2e03b647ea4)
 
@@ -234,7 +234,7 @@ Hoy he terminado el diseño de la parte superior del sistema de percepcion corri
 
 ![Screenshot from 2024-09-13 11-08-48](https://github.com/user-attachments/assets/20811e37-79c1-41aa-8dba-968456a43e22)
 
-Tambien he terminado el URDF del sistema de percepción:
+También he terminado el URDF del sistema de percepción:
 
 ![Screenshot from 2024-09-13 19-26-51](https://github.com/user-attachments/assets/9fcc0558-d1cd-4034-8ce7-4172d8160620)
 
@@ -242,11 +242,11 @@ Tambien he terminado el URDF del sistema de percepción:
 
 ## 15-09-2024
 
-Hoy he simplificado los modelos 3D ya que me tardaba mucho en cargar en RVIZ2 debido al gran tamaño de los modelos. Para ello he crado copias de los modelos que tenia pero usando solo formas geometricas simples teniendo como resultado:
+Hoy he simplificado los modelos 3D, ya que tardaban mucho en cargar en RVIZ2 debido al gran tamaño de los modelos. Para ello, he creado copias de los modelos que tenía, pero usando solo formas geométricas simples, obteniendo como resultado:
 
-DAE de la base donde se apoya el lidar: 70.3 MB -> 174.2 kB
-DAE de la base donde se apoya la Jetson y la camara: 84.2 MB -> 174.3 kB
+DAE de la base donde se apoya el LIDAR: 70.3 MB -> 174.2 kB
+DAE de la base donde se apoya la Jetson y la cámara: 84.2 MB -> 174.3 kB
 DAE del compartimento de los cables y de las agarraderas: 805.3 MB -> 46.3 kB 
 
-Tambien he mejorado un poco el urdf ajustando los links y creo que podría simplificar mas los modelos 3D pero no lo veo ya necesario.
+También he mejorado un poco el URDF ajustando los links y creo que podría simplificar más los modelos 3D, pero no lo considero necesario.
 

@@ -180,7 +180,7 @@ sudo docker container ls -a
 sudo docker container rm [container] (pej: 0c367eb634d1)
 ```
 
-## 10-09-24
+## 10-09-2024
 Hoy he probado a ejecutar el sistema de percepción en otra Jetson, pero esta vez con Ubuntu 20.04, ROS-Foxy y los drivers instalados de JetPack de NVIDIA, para ver si los nodos de la imagen a color y el pointcloud dejaban de fallar con los drivers correctamente instalados. Sin embargo, no ha sido el caso.
 
 Al parecer, esto es un problema conocido tanto por Intel RealSense como por NVIDIA. Además, los JetPacks con Ubuntu 20.04 también presentan problemas al iniciar sesión en el sistema, ya que la mayoría de las veces no es posible hacerlo; simplemente aparece un aviso de error.
@@ -192,7 +192,7 @@ Al parecer, esto es un problema conocido tanto por Intel RealSense como por NVID
 
 Mañana continuaré probando a ver si puedo mejorar el funcionamiento de la cámara, y también intentaré construir un mapa 3D con el sistema de percepción usando el paquete de [lidarslam_ros2](https://github.com/rsasaki0109/lidarslam_ros2)
 
-## 11-09-24
+## 11-09-2024
 
 Hoy he probado a construir un mapa 3D usando mi sistema de percepción y el paquete de [lidarslam_ros2](https://github.com/rsasaki0109/lidarslam_ros2) y ha funcionado:
 
@@ -203,7 +203,7 @@ También he intentado mejorar el problema de rendimiento que tengo con la cámar
 ![Screenshot from 2024-09-12 11-21-00](https://github.com/user-attachments/assets/69178d02-1a99-4c9b-a6a6-1e700b1dac33)
 ![Screenshot from 2024-09-12 11-21-51](https://github.com/user-attachments/assets/165bdb5d-aa91-4579-a28d-75637876daa5)
 
-## 12-09-24
+## 12-09-2024
 
 Hoy he continuado con el diseño del nuevo compartimento para el sistema de percepción, que será empleado para guardar la batería portátil y los cables del sistema. Para ello, añadí unas ranuras para facilitar la ventilación en la Jetson y diseñé unas agarraderas para que el usuario pueda manejar el sistema de percepción con mayor facilidad cuando desee mapear distintos entornos.
 
@@ -211,7 +211,7 @@ Hoy he continuado con el diseño del nuevo compartimento para el sistema de perc
 ![Screenshot from 2024-09-12 11-49-25](https://github.com/user-attachments/assets/af76b145-3831-4808-9a17-a6cbf2cfd38a)
 ![Screenshot from 2024-09-12 11-49-42](https://github.com/user-attachments/assets/0a454e55-ac49-4e03-9ade-057ab3efb0d9)
 
-## 13-09-24
+## 13-09-2024
 
 Hoy he terminado de imprimir las agarraderas y el compartimento para la batería portátil y los cables. El resultado ha sido óptimo, y el diseño es capaz de almacenar todos los cables y soportar el peso del sistema, sujetándolo solo por las agarraderas, las cuales son bastante cómodas. Solo falta terminar el diseño de la parte superior que asegura la Jetson, la cámara y el LIDAR, y el diseño estaría listo. Esa será la tarea de hoy. Dejo un par de enlaces a videos que podrían ser de interés, así como el resultado del diseño.
 
@@ -224,7 +224,7 @@ Resultado:
 
 ![WhatsApp Image 2024-09-13 at 10 43 19](https://github.com/user-attachments/assets/896c9f8c-306a-4790-8280-ecac9ec50bcb)
 
-## 14-09-24
+## 14-09-2024
 
 Hoy he terminado el diseño de la parte superior del sistema de percepcion corrigiendo la ubicación de los tornillos del lidar que presentaban un ligero error y aumentando la altura de los soportes donde va a ir apoyado el lidar para facilitar al usuario que pueda atornillarlo correctamente siendo este el resultado:
 
@@ -240,7 +240,7 @@ Tambien he terminado el URDF del sistema de percepción:
 
 ![Screenshot from 2024-09-13 19-26-35](https://github.com/user-attachments/assets/1d5c26db-e56d-41dd-8bcd-1ecc6fa6747b)
 
-## 15-09-24
+## 15-09-2024
 
 Hoy he simplificado los modelos 3D ya que me tardaba mucho en cargar en RVIZ2 debido al gran tamaño de los modelos. Para ello he crado copias de los modelos que tenia pero usando solo formas geometricas simples teniendo como resultado:
 

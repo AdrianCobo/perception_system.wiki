@@ -234,10 +234,9 @@ Hoy he terminado el diseño de la parte superior del sistema de percepcion corri
 
 Tambien he terminado el URDF del sistema de percepción:
 
-![Screenshot from 2024-09-13 19-26-35](https://github.com/user-attachments/assets/1d5c26db-e56d-41dd-8bcd-1ecc6fa6747b)
 ![Screenshot from 2024-09-13 19-26-51](https://github.com/user-attachments/assets/9fcc0558-d1cd-4034-8ce7-4172d8160620)
 
-
+![Screenshot from 2024-09-13 19-26-35](https://github.com/user-attachments/assets/1d5c26db-e56d-41dd-8bcd-1ecc6fa6747b)
 
 ## 15-09-24
 

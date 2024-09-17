@@ -252,5 +252,11 @@ También he mejorado un poco el URDF ajustando los links y creo que podría simp
 
 ## 16-09-24
 
+Hoy he terminado de pontar el sistema de percepcion con las ultimas piezas que me faltaban por imprimir (las de la parte superior) siendo este el resultado:
+
+![WhatsApp Image 2024-09-17 at 13 29 25](https://github.com/user-attachments/assets/5862f907-e5a1-46cb-a1fd-c758c52a8618)
+![WhatsApp Image 2024-09-17 at 13 29 26](https://github.com/user-attachments/assets/600956c6-30e2-460a-aea8-40e1ef80f9a1)
+
+
  
 

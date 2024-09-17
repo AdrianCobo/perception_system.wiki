@@ -252,11 +252,18 @@ También he mejorado un poco el URDF ajustando los links y creo que podría simp
 
 ## 16-09-24
 
-Hoy he terminado de pontar el sistema de percepcion con las ultimas piezas que me faltaban por imprimir (las de la parte superior) siendo este el resultado:
+Hoy he terminado de montar el sistema de percepción con las últimas piezas que me faltaban por imprimir (las de la parte superior), y este es el resultado:
 
 ![WhatsApp Image 2024-09-17 at 13 29 25](https://github.com/user-attachments/assets/5862f907-e5a1-46cb-a1fd-c758c52a8618)
 ![WhatsApp Image 2024-09-17 at 13 29 26](https://github.com/user-attachments/assets/600956c6-30e2-460a-aea8-40e1ef80f9a1)
 
+Finalmente, intenté actualizar los drivers de Nvidia para compilar desde fuentes las librerías de la cámara, habilitando el uso de la GPU de la Jetson, para ver si así por fin funcionaba el pointcloud. Sin embargo, el sistema operativo se estropeó, por lo que tuve que volver a instalar Ubuntu 22 y ROS2 Humble en la Jetson.
+
+## 17-09-24 
+
+Hoy he terminado de configurar el sistema operativo tras el problema de ayer, y he probado, en lugar de actualizar los drivers, a borrarlos y reinstalarlos, por si acaso se tratara de algún problema de compatibilidad o de paquetes dañados que provocaron el fallo en el sistema. Sin embargo, tras haber completado la actualización, el sistema operativo volvió a estropearse. Por el momento, no voy a volver a actualizar los drivers y continuaré con el sistema sin el pointcloud, ya que no es algo necesario para su correcto funcionamiento.
+
+Ahora toca volver a instalar Ubuntu 22 y ROS2...
 
  
 

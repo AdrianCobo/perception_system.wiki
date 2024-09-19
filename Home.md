@@ -269,7 +269,7 @@ Ahora toca volver a instalar Ubuntu 22 y ROS2...
 
 Hoy he terminado de instalar y configurar la Jetson y los paquetes de ROS para poder realizar las primeras pruebas de construcción de mapas 3D, ¡y el resultado ha sido exitoso!
 
-![Resultado del Experimento](https://drive.google.com/file/d/1VGTcvLKiD8vrUgkvgi9_q75DOobXr2hW/view?usp=sharing)
+[![Resultado del Experimento](https://static.vecteezy.com/system/resources/previews/006/172/636/large_2x/play-video-logo-design-template-collection-free-vector.jpg)](https://drive.google.com/file/d/1VGTcvLKiD8vrUgkvgi9_q75DOobXr2hW/view?usp=sharing)
 
 En este primer experimento, solo utilizo la nube de puntos del LiDAR (sin la IMU, aunque también estaba activada) para generar el mapa.
 Al mismo tiempo que realizaba el experimento, guardé los mensajes de ROS de los sensores usando rosbag, tanto del LiDAR como de la IMU, para poder replicar el experimento en cualquier momento sin tener que usar el sistema de percepción.

@@ -250,7 +250,7 @@ DAE del compartimento de los cables y de las agarraderas: 805.3 MB -> 46.3 kB
 
 También he mejorado un poco el URDF ajustando los links y creo que podría simplificar más los modelos 3D, pero no lo considero necesario.
 
-## 16-09-24
+## 16-09-2024
 
 Hoy he terminado de montar el sistema de percepción con las últimas piezas que me faltaban por imprimir (las de la parte superior), y este es el resultado:
 
@@ -259,11 +259,21 @@ Hoy he terminado de montar el sistema de percepción con las últimas piezas que
 
 Finalmente, intenté actualizar los drivers de Nvidia para compilar desde fuentes las librerías de la cámara, habilitando el uso de la GPU de la Jetson, para ver si así por fin funcionaba el pointcloud. Sin embargo, el sistema operativo se estropeó, por lo que tuve que volver a instalar Ubuntu 22 y ROS2 Humble en la Jetson.
 
-## 17-09-24 
+## 17-09-2024 
 
 Hoy he terminado de configurar el sistema operativo tras el problema de ayer, y he probado, en lugar de actualizar los drivers, a borrarlos y reinstalarlos, por si acaso se tratara de algún problema de compatibilidad o de paquetes dañados que provocaron el fallo en el sistema. Sin embargo, tras haber completado la actualización, el sistema operativo volvió a estropearse. Por el momento, no voy a volver a actualizar los drivers y continuaré con el sistema sin el pointcloud, ya que no es algo necesario para su correcto funcionamiento.
 
 Ahora toca volver a instalar Ubuntu 22 y ROS2...
 
+## 18-09-2024
+
+Hoy he terminado de instalar y configurar la Jetson y los paquetes de ROS para poder realizar las primeras pruebas de construcción de mapas 3D, ¡y el resultado ha sido exitoso!
+
+![Resultado del Experimento](https://drive.google.com/file/d/1VGTcvLKiD8vrUgkvgi9_q75DOobXr2hW/view?usp=sharing)
+
+En este primer experimento, solo utilizo la nube de puntos del LiDAR (sin la IMU, aunque también estaba activada) para generar el mapa.
+Al mismo tiempo que realizaba el experimento, guardé los mensajes de ROS de los sensores usando rosbag, tanto del LiDAR como de la IMU, para poder replicar el experimento en cualquier momento sin tener que usar el sistema de percepción.
+
+Los siguientes experimentos a realizar serán comparar la precisión del mapa usando solo el LiDAR frente a usar también la IMU, y observar qué sucede al utilizar el sistema de percepción para mapear entornos que no sean exclusivamente un edificio de una sola planta.
  
 

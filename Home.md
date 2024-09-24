@@ -294,3 +294,5 @@ Resultado:
 ![Screenshot from 2024-09-24 15-38-33](https://github.com/user-attachments/assets/cddb844e-377f-4a42-8164-16211c39795d)
 
 ![Screenshot from 2024-09-24 15-38-47](https://github.com/user-attachments/assets/bf7a363e-3138-4caa-b294-f51c81aebe67)
+
+Y también hemos probado a usar Ubuntu 24 con ros Jazzy.

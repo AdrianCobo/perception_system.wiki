@@ -278,13 +278,13 @@ Los siguientes experimentos a realizar serán comparar la precisión del mapa us
  
 ## 23-09-2024
 
-Hoy he vuelto a probar a actualizar los drivers manualmente para ver si mejoraba el comprortamiento de la camara. He intendado esta vez la version de drivers de cuda 11-8 y me he vuelto a cargar el sistema operativo. Hemos decidido probar a usar una Nuc y ver si el rendimiento es mejor ya que no estamos usando la grafica de la jetson que era para lo que la queriamos debido a estos problemas de compatibilidad. Esa sera la tarea de mañana.
+Hoy he vuelto a intentar actualizar los drivers manualmente para ver si mejoraba el comportamiento de la cámara. Esta vez probé la versión de drivers de CUDA 11.8 y terminé dañando el sistema operativo nuevamente. Hemos decidido probar a usar una NUC para ver si el rendimiento es mejor, ya que no estamos utilizando la gráfica de la Jetson, que era para lo que la queríamos, debido a estos problemas de compatibilidad. Esa será la tarea de mañana.
 
 ## 24-09-2024
-Hoy he instalado ubuntu 22 en la nuc para ver si por fin los problemas de la camara se solucionaban (que no tenia imagen de color y pointcloud a la vez). Y ya ha funcionado correctamente a si que finalmente nos vamos a quedar con la nuc y a descartar la jetson
+Hoy he instalado Ubuntu 22 en la NUC para ver si, por fin, se solucionaban los problemas con la cámara (que no mostraba imagen a color y nube de puntos al mismo tiempo). Finalmente, ha funcionado correctamente, así que nos vamos a quedar con la NUC y descartaremos la Jetson. También he actualizado los launchers.
 
 Resultado final:
 
 ![Screenshot from 2024-09-24 12-40-28](https://github.com/user-attachments/assets/4b07d971-e86d-4f48-82ba-9b1ccb7ae04b)
 
-Tambien he actualizado los launcher. Faltaria actualizar el urdf e imprimir ya la version definitiva del sistema de percepcion.
+Solo faltaría actualizar el URDF e imprimir ya la versión definitiva del sistema de percepción.

@@ -8,7 +8,7 @@ export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
 4) Compila
 5) Instala los paquetes de la camara
 ```shell
-sudo apt install ros-humble-librealsense2-* ros-humble-imu-filter-madgwick-* ros-humble-realsense2-*
+sudo apt install ros-humble-librealsense2-* ros-humble-xacro ros-humble-realsense2-description ros-humble-imu-filter-madgwick-* ros-humble-realsense2-*
 rosdep update
 rosdep install --from-paths src --ignore-src -y --skip-keys "fastcdr rti-connext-dds-5.3.1 urdfdom_headers"
 ```

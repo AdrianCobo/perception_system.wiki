@@ -295,4 +295,9 @@ Resultado:
 
 ![Screenshot from 2024-09-24 15-38-47](https://github.com/user-attachments/assets/bf7a363e-3138-4caa-b294-f51c81aebe67)
 
-Y también hemos probado a usar Ubuntu 24 con ros Jazzy.
+Y también hemos probado a usar Ubuntu 24 con ros Jazzy y también ha funcionado correctamente aunque he tenido que configurar las reglas udev ya que no detectaba bien el usb de la cámara.
+
+Resultado:
+
+![Screenshot from 2024-09-24 15-51-20](https://github.com/user-attachments/assets/756d2fc9-0cc8-4437-96cc-35f96e12da4e)
+

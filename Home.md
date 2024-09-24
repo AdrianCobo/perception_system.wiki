@@ -287,4 +287,10 @@ Resultado final:
 
 ![Screenshot from 2024-09-24 12-40-28](https://github.com/user-attachments/assets/4b07d971-e86d-4f48-82ba-9b1ccb7ae04b)
 
-Solo faltaría actualizar el URDF e imprimir ya la versión definitiva del sistema de percepción.
+Finalmente, he aprovechado el tiempo mientras se cargaba la batería portátil para actualizar el modelo 3D del compartimento que va a guardar los cables del sistema de percepción y la NUC. Solo falta ajustar la altura de los soportes laterales y su posición, así como reducir el tamaño de la caja, ya que la NUC es más pequeña que la Jetson. También he añadido unas rejillas en la parte posterior para poder revisar fácilmente el nivel de la batería portátil, además de desconectar y conectar los cables del sistema sin problemas.
+
+Resultado:
+
+![Screenshot from 2024-09-24 15-38-33](https://github.com/user-attachments/assets/cddb844e-377f-4a42-8164-16211c39795d)
+
+![Screenshot from 2024-09-24 15-38-47](https://github.com/user-attachments/assets/bf7a363e-3138-4caa-b294-f51c81aebe67)

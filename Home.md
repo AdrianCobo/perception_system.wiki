@@ -276,4 +276,15 @@ Al mismo tiempo que realizaba el experimento, guardé los mensajes de ROS de los
 
 Los siguientes experimentos a realizar serán comparar la precisión del mapa usando solo el LiDAR frente a usar también la IMU, y observar qué sucede al utilizar el sistema de percepción para mapear entornos que no sean exclusivamente un edificio de una sola planta.
  
+## 23-09-2024
 
+Hoy he vuelto a probar a actualizar los drivers manualmente para ver si mejoraba el comprortamiento de la camara. He intendado esta vez la version de drivers de cuda 11-8 y me he vuelto a cargar el sistema operativo. Hemos decidido probar a usar una Nuc y ver si el rendimiento es mejor ya que no estamos usando la grafica de la jetson que era para lo que la queriamos debido a estos problemas de compatibilidad. Esa sera la tarea de mañana.
+
+## 24-09-2024
+Hoy he instalado ubuntu 22 en la nuc para ver si por fin los problemas de la camara se solucionaban (que no tenia imagen de color y pointcloud a la vez). Y ya ha funcionado correctamente a si que finalmente nos vamos a quedar con la nuc y a descartar la jetson
+
+Resultado final:
+
+![Screenshot from 2024-09-24 12-40-28](https://github.com/user-attachments/assets/4b07d971-e86d-4f48-82ba-9b1ccb7ae04b)
+
+Tambien he actualizado los launcher. Faltaria actualizar el urdf e imprimir ya la version definitiva del sistema de percepcion.

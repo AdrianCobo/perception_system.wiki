@@ -20,6 +20,12 @@ Posible mensaje de error: [realsense2_camera_node-1]  24/09 12:16:19,876 ERROR [
 [Solución](https://dev.intelrealsense.com/docs/compiling-librealsense-for-linux-ubuntu-guide?_ga=2.136179505.1802472520.1727172753-1313938100.1727172753)
 *Sigue el tutorial solo hasta ejecutar el script: ./scripts/setup_udev_rules.sh  
 
+## Lanzar simulación:
+```shell
+ros2 launch perception_system simulated_system.launch.py
+ros2 launch perception_system lidarslam.launch.py
+ros2 bag play rosbag2_2000_01_01-02_08_14_0-001.db3
+```
 
 ## Setting Cuda:
  ros2 launch perception_system perception_system.launch.py

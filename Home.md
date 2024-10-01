@@ -301,3 +301,6 @@ Resultado:
 
 ![Screenshot from 2024-09-24 15-51-20](https://github.com/user-attachments/assets/756d2fc9-0cc8-4437-96cc-35f96e12da4e)
 
+## 26-09-2024
+
+Hoy he grabado los últimos rosbags usando la NUC para el mapa del laboratorio y la Jetson para el mapa de la primera planta, ya que la NUC dejó de funcionar por motivos desconocidos (no daba salida HDMI). También descubrimos que el paquete lidarslam_ros no tiene soporte en ROS2 Jazzy, por lo que decidimos utilizar el paquete de MOLA, el cual nos arrojó resultados más precisos y mejores, siendo capaz de distinguir entre distintas plantas en el mapa.

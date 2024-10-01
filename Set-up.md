@@ -27,6 +27,8 @@ ros2 launch perception_system lidarslam.launch.py
 ros2 bag play rosbag2_2000_01_01-02_08_14_0-001.db3
 ```
 
+¡¡¡ No olvides cambiar los ficheros de /config y los topics de los launchers segun tus necesidades!!!
+
 ## Setting Cuda:
  ros2 launch perception_system perception_system.launch.py
  ros2 launch lidarslam  lidarslam.launch.py

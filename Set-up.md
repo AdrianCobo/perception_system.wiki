@@ -1,5 +1,5 @@
 1) Instala Ros2 [Probado en [Humble](https://docs.ros.org/en/humble/Installation/Alternatives/Ubuntu-Development-Setup.html)] y Jazzy
-2) Install cyclone as rmw_dds
+2) Instala cyclone as rmw_dds (optional)
 ```shell
 sudo apt install ros-humble-rmw-cyclonedds-cpp*
 export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp

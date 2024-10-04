@@ -13,6 +13,11 @@ rosdep update
 rosdep install --from-paths src --ignore-src -y --skip-keys "fastcdr rti-connext-dds-5.3.1 urdfdom_headers"
 ```
 
+## Prueba el sistema con mola:
+```shell
+sudo apt install  ros-$ROS_DISTRO-mola  ros-$ROS_DISTRO-mola-lidar-odometry
+```
+
 ## Problemas conocidos:
 Si tienes problemas con la imu de la camara prueba a configurar las reglas udev:  
 Posible mensaje de error: [realsense2_camera_node-1]  24/09 12:16:19,876 ERROR [138762487072320] (backend-v4l2.cpp:2970) xioctl(VIDIOC_QBUF) failed when requesting new frame! fd: 31 error: No such device  

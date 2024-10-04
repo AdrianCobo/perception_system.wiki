@@ -16,6 +16,9 @@ rosdep install --from-paths src --ignore-src -y --skip-keys "fastcdr rti-connext
 ## Prueba el sistema con mola:
 ```shell
 sudo apt install  ros-$ROS_DISTRO-mola  ros-$ROS_DISTRO-mola-lidar-odometry
+ros2 launch perception_system simulated_system.launch.py
+ros2 launch mola_lidar_odometry ros2-lidar-odometry.launch.py lidar_topic_name:=/rslidar_points
+ros2 bag play rosbag2_2024_09_18-16_48_39
 ```
 
 ## Problemas conocidos:

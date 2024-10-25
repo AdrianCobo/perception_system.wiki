@@ -304,3 +304,6 @@ Resultado:
 ## 26-09-2024
 
 Hoy he grabado los últimos rosbags usando la NUC para el mapa del laboratorio y la Jetson para el mapa de la primera planta, ya que la NUC dejó de funcionar por motivos desconocidos (no daba salida HDMI). También descubrimos que el paquete lidarslam_ros no tiene soporte en ROS2 Jazzy, por lo que decidimos utilizar el paquete de MOLA, el cual nos arrojó resultados más precisos y mejores, siendo capaz de distinguir entre distintas plantas en el mapa.
+
+## 26-09-2024
+Se hicieron los experimentos de construccion de mapa de la zona exterior al laboratorio 3 y de la planta 1 del laboratorio 3 y aulario 3 con el sistema de percepción en el tiago. También se probó la ultima versión del chasis del sistema de percepción.
